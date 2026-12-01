@@ -26,6 +26,7 @@
   - [Accommodation](#accommodation)
   - [Media](#media)
   - [Food](#food)
+  - [Nightlife](#nightlife)
   - [Fun](#fun)
   - [Weather](#weather)
   - [Climate Change](#climate-change)
@@ -153,6 +154,10 @@
 - [ViaMichelin](https://www.viamichelin.com/web/Search-Restaurants) - Selected restaurants from the MICHELIN Guide.
 - [mundraub](https://mundraub.org/map) - Edible plants and fruits worldwide.
 - [McBroken](https://mcbroken.com/) - Is the McDonald's Ice Cream machine broken?
+
+## Nightlife
+
+- [Tgirlmap](https://tgirlmap.com/) - Trans-friendly bars, cabarets, trans club nights and drag shows worldwide, in 6 languages.
 
 ## Fun
 
