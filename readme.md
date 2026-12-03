@@ -188,6 +188,7 @@
 - [Old Maps Online](https://www.oldmapsonline.org) - Historical maps around the world.
 - [Mapire](https://mapire.eu/) - Portal for historical maps.
 - [Painted Planet](https://hicsuntleones.nl/paintedplanet) - Geolocated paintings of cityscapes and landscapes.
+- [Pinpast](https://pinpast-preview.pinpast.workers.dev/italy?y=1478) - Interactive historical border atlas and map quiz of Italy (1300-1871).
 
 ## 3D Earth
 
