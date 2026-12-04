@@ -21,6 +21,7 @@
   - [Sea](#sea)
   - [Train](#train)
   - [Airspace](#airspace)
+  - [Place rules](#place-rules)
   - [Satellites](#satellites)
   - [Sights](#sights)
   - [Accommodation](#accommodation)
@@ -115,6 +116,10 @@
 - [Flightradar24](https://www.flightradar24.com/) - Real time flight tracker map.
 - [ADS-B Exchange](https://globe.adsbexchange.com/) - Aircraft tracking.
 - [Sondehub](https://sondehub.org/) - Live tracking of radiosonde flights.
+
+## Place rules
+
+- [OpenPlaceRules](https://openplacerules.org) - Map of source-linked venue rules for camera glasses, recording, drones and robots.
 
 ## Satellites
 
