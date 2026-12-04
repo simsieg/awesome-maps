@@ -136,6 +136,7 @@
 ## Accommodation
 
 - [Open Camping Map](https://opencampingmap.org) - World map of camping sites.
+- [Soho Houses Map](https://sohomap.cc) - Interactive world map of all 58 Soho House locations (open and upcoming) with nearby bookable hotels.
 
 ## Media
 
