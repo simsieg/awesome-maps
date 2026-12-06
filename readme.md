@@ -50,6 +50,7 @@
 - [OpenStreetMap](https://www.openstreetmap.org/) - The free wiki world map.
 - [MapQuest](https://www.mapquest.com/) - Explore driving directions, maps, live traffic updates and road, nearby businesses, restaurants and hotels.
 - [Draw on a Map](https://drawonamap.com/) - Draw, annotate, and share interactive maps in a browser without an account.
+- [Countries Visited Map](https://unveilmap.com/tools/countries-visited-map/) - Colour the countries you have visited and download the map as an image, in the browser without an account.
 
 ## Public Transport
 
