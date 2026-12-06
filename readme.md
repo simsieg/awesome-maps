@@ -157,6 +157,7 @@
 ## Fun
 
 - [Pinball Map](https://www.pinballmap.com/map) - Open source crowdsourced worldwide map of public pinball machines.
+- [Farflung (PuzzleFern)](https://puzzlefern.com/farflung/) - Free, ad-free daily browser geography distance-and-direction deduction puzzle (no signup required).
 
 ## Weather
 
