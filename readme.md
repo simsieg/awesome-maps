@@ -145,6 +145,7 @@
 - [WikiShootMe](https://wikishootme.toolforge.org/) - Wikipedia images and articles on a map.
 - [Newspaper Map](https://newspapermap.com/) - Find and translate all newspapers in the world.
 - [OpenBookCase](https://openbookcase.de/map) - Search and find public bookcases.
+- [zig~zag](https://www.zig-zag.fm/) - Explore over 3 million Discogs releases on a map laid out by musical similarity and coloured by style.
 
 ## Food
 
