@@ -188,6 +188,7 @@
 - [Old Maps Online](https://www.oldmapsonline.org) - Historical maps around the world.
 - [Mapire](https://mapire.eu/) - Portal for historical maps.
 - [Painted Planet](https://hicsuntleones.nl/paintedplanet) - Geolocated paintings of cityscapes and landscapes.
+- [Historic Aerial View](https://historicaerialview.com/) - Historic aerial photos and satellite imagery of any place from 1924 to today, with before-and-after comparison.
 
 ## 3D Earth
 
