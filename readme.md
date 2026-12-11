@@ -179,6 +179,7 @@
 ## Catastrophes
 
 - [Earthquake Track](https://earthquaketrack.com/) - Map of earthquakes.
+- [EarthLiveMap](https://earthlivemap.com) - Live map of earthquakes, wildfires, cyclones, floods, volcanoes and tsunami messages from official open data.
 - [Forest Watch](https://fires.globalforestwatch.org/map) - Monitoring of forest and land fires.
 - [Live Cyber Threat Map](https://threatmap.checkpoint.com/) - Live map of cyber attacks.
 - [NUKEMAP](https://nuclearsecrecy.com/nukemap/) - Simulate explosions of nuclear weapons.
