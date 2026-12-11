@@ -188,6 +188,7 @@
 - [Old Maps Online](https://www.oldmapsonline.org) - Historical maps around the world.
 - [Mapire](https://mapire.eu/) - Portal for historical maps.
 - [Painted Planet](https://hicsuntleones.nl/paintedplanet) - Geolocated paintings of cityscapes and landscapes.
+- [Port Arthur & Dalny](https://historyofdalian.com/en/karta/) - Compare archival maps of Dalian and Port Arthur with present-day streets using an adjustable overlay.
 
 ## 3D Earth
 
