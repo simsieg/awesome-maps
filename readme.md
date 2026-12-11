@@ -193,6 +193,7 @@
 
 - [Google Earth](https://earth.google.com/web/) - 3D view of the Earth in space.
 - [Dark Sky Map](https://maps.darksky.net/?3d) - 3D Earth with different data layers.
+- [Earth 3D Explorer](https://mark-yuken.github.io/earth-3d-explorer/) - Walk and fly over 3D buildings and terrain anywhere on Earth, built only on open data.
 
 ## Extraterrestrial
 
