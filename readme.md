@@ -65,6 +65,7 @@
 ## Mercator projection
 
 - [The True Size Of](https://thetruesize.com/) - Compare the relative size of countries.
+- [Country Size Comparison Game](https://playsizecomparison.com/country-size-comparison-game) - Compare 84 equal-area Lambert country silhouettes side-by-side to explore Mercator projection distortion.
 
 ## Topography
 
