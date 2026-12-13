@@ -188,6 +188,7 @@
 - [Old Maps Online](https://www.oldmapsonline.org) - Historical maps around the world.
 - [Mapire](https://mapire.eu/) - Portal for historical maps.
 - [Painted Planet](https://hicsuntleones.nl/paintedplanet) - Geolocated paintings of cityscapes and landscapes.
+- [Pastlas](https://pastlas.com/) - Interactive historical world atlas with year-by-year borders, imperial roads, trade routes, ruler timelines, and CC BY SVG maps.
 
 ## 3D Earth
 
