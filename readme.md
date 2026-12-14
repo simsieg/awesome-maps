@@ -157,6 +157,7 @@
 ## Fun
 
 - [Pinball Map](https://www.pinballmap.com/map) - Open source crowdsourced worldwide map of public pinball machines.
+- [GamingCafeMap](https://gamingcafemap.com/) - Directory of 246 gaming cafes, PC bangs, LAN centers and airport gaming lounges in 56 cities across 8 countries, with PC counts, hours and hourly rates per venue.
 
 ## Weather
 
