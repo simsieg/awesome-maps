@@ -74,6 +74,7 @@
 - [HeyWhatsThat](https://www.heywhatsthat.com/) - Surface of the Earth visible from where you're standing.
 - [Peak Isolation](http://scriptdomain.net/voronoi-maps/isolation/) - Voronoi of the 15,000 most isolated peaks.
 - [PeakVisor](https://peakvisor.com/peak/mount-everest.html) - 3D panorama of any place.
+- [GaleriGIS Elevation Profile](https://galerigis.com/en/tools/elevation-profile) - Elevation along a line drawn on the map or along a GPX, KML or KMZ track.
 
 ## Outdoor
 
