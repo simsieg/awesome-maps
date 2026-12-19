@@ -157,6 +157,7 @@
 ## Fun
 
 - [Pinball Map](https://www.pinballmap.com/map) - Open source crowdsourced worldwide map of public pinball machines.
+- [World Geography Quiz](https://world-geography.com/world-map-quiz/) - Interactive no-login browser map quizzes for world countries, capitals, flags, and regional maps with a custom printable blank map PDF and QR builder.
 
 ## Weather
 
