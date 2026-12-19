@@ -193,6 +193,7 @@
 
 - [Google Earth](https://earth.google.com/web/) - 3D view of the Earth in space.
 - [Dark Sky Map](https://maps.darksky.net/?3d) - 3D Earth with different data layers.
+- [EarthBrowser](https://earthbrowser.com/) - Interactive 3D globe with live weather radar, lightning, hurricanes, earthquakes, wildfires, airports, tides, satellites, aurora, and topographic maps.
 
 ## Extraterrestrial
 
