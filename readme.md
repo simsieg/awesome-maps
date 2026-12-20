@@ -132,6 +132,7 @@
 - [AlleBurgen](https://www.alleburgen.de/index-atlas.php) - Castles, palaces and fortified buildings in Europe.
 - [Visit Sights](https://visitsights.com/) - Self-guided sightseeing tours by foot and individual sights all around the world.
 - [Wordl Travel Map](https://travelermap.net/national-parks) - National Parks Worldwide - Map, photos and other informations.
+- [HancutLog](https://hancutlog.app/en) - Free map of real-world K-drama filming locations in Korea, with scene notes and directions.
 
 ## Accommodation
 
