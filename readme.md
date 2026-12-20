@@ -89,6 +89,7 @@
 ## Facilities
 
 - [Box Locator](https://boxlocator.eu/en/map) - Find vending machines and other similar amenities around the world.
+- [PullThroughEV](https://pullthroughev.com/) - Find trailer-friendly pull-through EV fast-charging stations across North America.
 
 ## Accessibility
 
