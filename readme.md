@@ -199,6 +199,7 @@
 ### Nightsky
 
 - [Stellarium Web](https://stellarium-web.org/) - Virtual online planetarium.
+- [AuroraOval](https://auroraoval.com) - Live cloud-adjusted northern and southern lights viewing map combining 1-minute NOAA solar wind telemetry, OVATION oval reach, and Kp forecasts.
 
 ### Moon
 
