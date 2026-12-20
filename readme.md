@@ -170,6 +170,7 @@
 - [ShadeMap](https://shademap.app) - Global map simulating mountain, building and tree shadows for any date and time.
 - [Sunshine Atlas](https://sunshineatlas.com) - Interactive globe ranking 3,800+ destinations by average monthly sunshine hours and climate.
 - [WeatherChirp](https://weatherchirp.com) - World temperature map and monthly climate averages (temperature, rain, sunshine) for 30,000+ cities.
+- [BaroWatch](https://barowatch.com) - Global barometric pressure map tracking 96-hour pressure-drop velocity (Δ6h), migraine risk, and local air quality across 1,600+ cities.
 
 ## Climate Change
 
