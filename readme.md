@@ -188,6 +188,7 @@
 - [Old Maps Online](https://www.oldmapsonline.org) - Historical maps around the world.
 - [Mapire](https://mapire.eu/) - Portal for historical maps.
 - [Painted Planet](https://hicsuntleones.nl/paintedplanet) - Geolocated paintings of cityscapes and landscapes.
+- [WorldRewind](https://worldrewind.com/) - Interactive history globe with the borders of each period, short stories and printable maps by year.
 
 ## 3D Earth
 
