@@ -157,6 +157,7 @@
 ## Fun
 
 - [Pinball Map](https://www.pinballmap.com/map) - Open source crowdsourced worldwide map of public pinball machines.
+- [One Snowfield](https://yorben.me/snowfield/) - World map covered in snow that everybody draws in together, live. Santa flies over it on Christmas Eve.
 
 ## Weather
 
