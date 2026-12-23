@@ -50,6 +50,7 @@
 - [OpenStreetMap](https://www.openstreetmap.org/) - The free wiki world map.
 - [MapQuest](https://www.mapquest.com/) - Explore driving directions, maps, live traffic updates and road, nearby businesses, restaurants and hotels.
 - [Draw on a Map](https://drawonamap.com/) - Draw, annotate, and share interactive maps in a browser without an account.
+- [CountyMapFinder](https://countymapfinder.com/) - Offline browser lookup for all 3,235 US counties, FIPS codes, multi-county ZIP splits, and printable SVG or PDF maps.
 
 ## Public Transport
 
