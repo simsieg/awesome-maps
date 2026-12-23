@@ -145,6 +145,7 @@
 - [WikiShootMe](https://wikishootme.toolforge.org/) - Wikipedia images and articles on a map.
 - [Newspaper Map](https://newspapermap.com/) - Find and translate all newspapers in the world.
 - [OpenBookCase](https://openbookcase.de/map) - Search and find public bookcases.
+- [Movie Scene Map](https://moviescenemap.com) - Where films and series were shot and where games, anime and manga are set.
 
 ## Food
 
