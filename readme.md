@@ -170,6 +170,7 @@
 - [ShadeMap](https://shademap.app) - Global map simulating mountain, building and tree shadows for any date and time.
 - [Sunshine Atlas](https://sunshineatlas.com) - Interactive globe ranking 3,800+ destinations by average monthly sunshine hours and climate.
 - [WeatherChirp](https://weatherchirp.com) - World temperature map and monthly climate averages (temperature, rain, sunshine) for 30,000+ cities.
+- [Lunira](https://lunira.app/en/) - Light planner for photographers: sun, moon, Milky Way and shadows of buildings, trees and mountains, in 2D and 3D.
 
 ## Climate Change
 
