@@ -188,6 +188,7 @@
 - [Old Maps Online](https://www.oldmapsonline.org) - Historical maps around the world.
 - [Mapire](https://mapire.eu/) - Portal for historical maps.
 - [Painted Planet](https://hicsuntleones.nl/paintedplanet) - Geolocated paintings of cityscapes and landscapes.
+- [Brownstone Atlas](https://brownstoneatlas.com) - Seamless 20.7-gigapixel 1901-1919 Sanborn Fire Insurance atlas across all five NYC boroughs.
 
 ## 3D Earth
 
