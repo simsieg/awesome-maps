@@ -170,6 +170,7 @@
 - [ShadeMap](https://shademap.app) - Global map simulating mountain, building and tree shadows for any date and time.
 - [Sunshine Atlas](https://sunshineatlas.com) - Interactive globe ranking 3,800+ destinations by average monthly sunshine hours and climate.
 - [WeatherChirp](https://weatherchirp.com) - World temperature map and monthly climate averages (temperature, rain, sunshine) for 30,000+ cities.
+- [Weather Reason](https://weatherreason.com/tools/storm-replays/) - County maps of U.S. tornado and flash flood reports through time, with NOAA event IDs.
 
 ## Climate Change
 
