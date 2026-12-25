@@ -80,6 +80,7 @@
 - [OpenCycleMap](https://www.opencyclemap.org/) - Global cycling map for overview and planning.
 - [CyclOSM](https://www.cyclosm.org/) - Beautiful open cycle map.
 - [Komoot](https://www.komoot.com/plan) - Route planner for hiking, cycling and running.
+- [Biking Network](https://biking.network/gpx/) - Bike route planner with surface, elevation and popular roads, opens and edits GPX files.
 - [Light pollution map](https://www.lightpollutionmap.info) - Interactive world light pollution map.
 - [UrbexElite](https://www.google.com/maps/d/viewer?mid=1M6OeH-DCWCLHGLQ2_CiGPd0aO7IjPHqo&hl=de&ll=52.28141979857539%2C14.202343154077269&z=8) - Map of lost places.
 - [Bike-sharing World Map](https://bikesharingworldmap.com) - A map of the world's bikeshare services.
