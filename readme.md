@@ -150,6 +150,7 @@
 
 - [Happy Cow](https://www.happycow.net/veggiemap/) - World Map of Vegan/Vegetarian Restaurants and Health Food Stores.
 - [TasteAtlas](https://www.tasteatlas.com/search) - World food atlas.
+- [Map of Dishes](https://mapofdishes.com/) - Explore regional dishes by ingredient or meal, with local names and selected audio pronunciations.
 - [ViaMichelin](https://www.viamichelin.com/web/Search-Restaurants) - Selected restaurants from the MICHELIN Guide.
 - [mundraub](https://mundraub.org/map) - Edible plants and fruits worldwide.
 - [McBroken](https://mcbroken.com/) - Is the McDonald's Ice Cream machine broken?
