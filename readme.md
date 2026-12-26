@@ -106,6 +106,7 @@
 - [Rail Radar](http://raildar.co.uk/radar.html) - Real time movements of trains in the UK.
 - [Track Your Train Map](https://www.amtrak.com/track-your-train.html) - Live train tracking in the US.
 - [Chronotrains](https://www.chronotrains.com/) - How far can you travel from each station in less than 8 hours?
+- [World Train Map](https://worldtrainmap.com/) - Passenger train routes that run today, worldwide: high-speed, night, scenic and heritage lines, each with its facts.
 
 ## Airspace
 
