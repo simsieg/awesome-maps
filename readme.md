@@ -115,6 +115,7 @@
 - [Flightradar24](https://www.flightradar24.com/) - Real time flight tracker map.
 - [ADS-B Exchange](https://globe.adsbexchange.com/) - Aircraft tracking.
 - [Sondehub](https://sondehub.org/) - Live tracking of radiosonde flights.
+- [Where Can I Go?](https://farside.earth/go/) - Map of the countries you can reach on a direct flight, coloured by what your passport needs to enter.
 
 ## Satellites
 
