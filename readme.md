@@ -193,6 +193,7 @@
 
 - [Google Earth](https://earth.google.com/web/) - 3D view of the Earth in space.
 - [Dark Sky Map](https://maps.darksky.net/?3d) - 3D Earth with different data layers.
+- [Earth Streets](https://samautogear-commits.github.io/visit/) - Type any address and walk or drive there in 3D. Free browser game drawn from OpenStreetMap data.
 
 ## Extraterrestrial
 
