@@ -182,6 +182,7 @@
 - [Forest Watch](https://fires.globalforestwatch.org/map) - Monitoring of forest and land fires.
 - [Live Cyber Threat Map](https://threatmap.checkpoint.com/) - Live map of cyber attacks.
 - [NUKEMAP](https://nuclearsecrecy.com/nukemap/) - Simulate explosions of nuclear weapons.
+- [Emergency Monitor](https://emergencymonitor.app/en/) - Free live map of emergency calls and official warnings per country, from open data.
 
 ## Historic
 
