@@ -50,6 +50,7 @@
 - [OpenStreetMap](https://www.openstreetmap.org/) - The free wiki world map.
 - [MapQuest](https://www.mapquest.com/) - Explore driving directions, maps, live traffic updates and road, nearby businesses, restaurants and hotels.
 - [Draw on a Map](https://drawonamap.com/) - Draw, annotate, and share interactive maps in a browser without an account.
+- [KML and KMZ checker](https://traqxsoftware.com/google-earth-pro-desktop-download-ending) - Show places saved from Google Earth Pro on a simple map, and find what Google Earth on the web can't import.
 
 ## Public Transport
 
