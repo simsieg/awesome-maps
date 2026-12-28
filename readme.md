@@ -50,6 +50,8 @@
 - [OpenStreetMap](https://www.openstreetmap.org/) - The free wiki world map.
 - [MapQuest](https://www.mapquest.com/) - Explore driving directions, maps, live traffic updates and road, nearby businesses, restaurants and hotels.
 - [Draw on a Map](https://drawonamap.com/) - Draw, annotate, and share interactive maps in a browser without an account.
+- [Polity](https://labs.anaskhan.me/polity) - Interactive world atlas of two-way diplomatic state recognition across 205 polities and 15 disputed border zones.
+
 
 ## Public Transport
 
