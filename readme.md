@@ -188,6 +188,8 @@
 - [Old Maps Online](https://www.oldmapsonline.org) - Historical maps around the world.
 - [Mapire](https://mapire.eu/) - Portal for historical maps.
 - [Painted Planet](https://hicsuntleones.nl/paintedplanet) - Geolocated paintings of cityscapes and landscapes.
+- [Reignline](https://labs.anaskhan.me/reignline/) - Interactive historical map of South Asia showing who ruled where from the Indus cities to today, with source and license checks for every border.
+
 
 ## 3D Earth
 
