@@ -50,6 +50,7 @@
 - [OpenStreetMap](https://www.openstreetmap.org/) - The free wiki world map.
 - [MapQuest](https://www.mapquest.com/) - Explore driving directions, maps, live traffic updates and road, nearby businesses, restaurants and hotels.
 - [Draw on a Map](https://drawonamap.com/) - Draw, annotate, and share interactive maps in a browser without an account.
+- [Prefectures Japan Map Maker](https://www.prefecturestea.com/japan-map-maker) - Interactive 47-prefecture map maker for Japan with choropleth coloring, bilingual labels, PNG/SVG export, and CC0 GeoJSON without an account.
 
 ## Public Transport
 
