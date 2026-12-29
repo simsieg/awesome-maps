@@ -89,6 +89,7 @@
 ## Facilities
 
 - [Box Locator](https://boxlocator.eu/en/map) - Find vending machines and other similar amenities around the world.
+- [CoinShopMap](https://coinshopmap.com/) - A directory of coin shops by location, for collectors looking to buy, sell or have coins appraised close to home.
 
 ## Accessibility
 
