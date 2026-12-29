@@ -157,6 +157,7 @@
 ## Fun
 
 - [Pinball Map](https://www.pinballmap.com/map) - Open source crowdsourced worldwide map of public pinball machines.
+- [Walk and Guess](https://walkandguess.com/) - Free, zero-login 3D city-guessing browser game across hundreds of historic world cities in 180+ countries with live weather and street-level exploration.
 
 ## Weather
 
