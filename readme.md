@@ -170,6 +170,7 @@
 - [ShadeMap](https://shademap.app) - Global map simulating mountain, building and tree shadows for any date and time.
 - [Sunshine Atlas](https://sunshineatlas.com) - Interactive globe ranking 3,800+ destinations by average monthly sunshine hours and climate.
 - [WeatherChirp](https://weatherchirp.com) - World temperature map and monthly climate averages (temperature, rain, sunshine) for 30,000+ cities.
+- [Snowvy](https://snowvy.com/map/) - Free, no-login 3D mountain map showing modelled snow conditions slope by slope, dated explanations, and hourly sun and shade across ~4,300 ski areas and ~330 touring zones (modelled context, not an avalanche forecast).
 
 ## Climate Change
 
