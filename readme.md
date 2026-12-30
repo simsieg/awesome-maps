@@ -17,6 +17,7 @@
   - [Topography](#topography)
   - [Outdoor](#outdoor)
   - [Facilities](#facilities)
+  - [Technology](#technology)
   - [Accessibility](#accessibility)
   - [Sea](#sea)
   - [Train](#train)
@@ -89,6 +90,10 @@
 ## Facilities
 
 - [Box Locator](https://boxlocator.eu/en/map) - Find vending machines and other similar amenities around the world.
+
+## Technology
+
+- [AI Power Atlas](https://amir-h-rassafi.github.io/ai-power-atlas/) - Open-data world atlas of the global AI build-out, mapping AI campuses, energy grids, chips, adoption across 147 economies, and daily geo-pinned news.
 
 ## Accessibility
 
