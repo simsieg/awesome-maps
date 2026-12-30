@@ -85,6 +85,7 @@
 - [Bike-sharing World Map](https://bikesharingworldmap.com) - A map of the world's bikeshare services.
 - [Calisthenicslivemap](https://calisthenicslivemap.com/map) - Outdoor calisthenics and street workout spots worldwide, with the equipment listed per location.
 - [Slopie](https://slopie.app/map) - 3D map of more than 4,000 ski resorts with every piste and lift on the terrain.
+- [Undercover](https://undercover.ph) - Compare walking routes in the Philippines by shade at a given hour or shelter from rain.
 
 ## Facilities
 
