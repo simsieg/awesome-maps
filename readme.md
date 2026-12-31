@@ -188,6 +188,7 @@
 - [Old Maps Online](https://www.oldmapsonline.org) - Historical maps around the world.
 - [Mapire](https://mapire.eu/) - Portal for historical maps.
 - [Painted Planet](https://hicsuntleones.nl/paintedplanet) - Geolocated paintings of cityscapes and landscapes.
+- [Atlas Anatolia](https://atlasanatolia.com/) - Interactive global map of 310 excavated ancient archaeological sites across 67 countries, with chronological timelines, regional historical maps, and CC BY-SA 4.0 GeoJSON/CSV exports.
 
 ## 3D Earth
 
