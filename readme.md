@@ -145,6 +145,7 @@
 - [WikiShootMe](https://wikishootme.toolforge.org/) - Wikipedia images and articles on a map.
 - [Newspaper Map](https://newspapermap.com/) - Find and translate all newspapers in the world.
 - [OpenBookCase](https://openbookcase.de/map) - Search and find public bookcases.
+- [AnimatedTravelMap](https://animatedtravelmap.com) - Turn a trip into an animated map video from typed cities, a GPX file or a Google Timeline export.
 
 ## Food
 
