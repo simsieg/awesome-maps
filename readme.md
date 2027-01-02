@@ -114,6 +114,7 @@
 - [SkyVector](https://skyvector.com/) - Worldwide Aeronautical Charts.
 - [Flightradar24](https://www.flightradar24.com/) - Real time flight tracker map.
 - [ADS-B Exchange](https://globe.adsbexchange.com/) - Aircraft tracking.
+- [Flyprint](https://flyprint.org) - Your own flights on a globe, along the paths the aircraft really flew.
 - [Sondehub](https://sondehub.org/) - Live tracking of radiosonde flights.
 
 ## Satellites
